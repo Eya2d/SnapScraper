@@ -167,7 +167,12 @@ const enToArMap = new Map(Object.entries(translations).map(([ar, en]) => [en, ar
 const arPartialRegex = new RegExp([...arToEnMap.keys()].join("|"), "g");
 const enPartialRegex = new RegExp([...enToArMap.keys()].join("|"), "g");
 
+// === منع الترجمة المتكررة ===
+// نضيف علامة data-translated-to على كل عنصر تمت ترجمته
 function translateNode(node, lang) {
+  // منع الترجمة المكررة
+  if (node.dataset && node.dataset.translatedTo === lang) return;
+
   if (node.nodeType === 3) {
     let text = node.nodeValue;
     if (!text.trim()) return;
@@ -187,30 +192,44 @@ function translateNode(node, lang) {
     }
 
     node.nodeValue = translated;
+
     if (node.parentElement) {
       node.parentElement.style.direction = lang === "ar" ? "rtl" : "ltr";
+      node.parentElement.dataset.translatedTo = lang; // ← نضيف العلامة هنا
     }
-  } 
-  else if (node.nodeType === 1) {
+
+  } else if (node.nodeType === 1) {
+
+    // منع الترجمة المكررة للعناصر
+    node.dataset.translatedTo = lang;
+
     // ترجمة title
     if (node.hasAttribute("title")) {
       let titleText = node.getAttribute("title");
-      node.setAttribute("title", lang === "en" ? (arToEnMap.get(titleText) || titleText) : (enToArMap.get(titleText) || titleText));
+      node.setAttribute(
+        "title",
+        lang === "en" ? (arToEnMap.get(titleText) || titleText) : (enToArMap.get(titleText) || titleText)
+      );
     }
 
     // ترجمة placeholder
     if (node.hasAttribute("placeholder")) {
-      let placeholderText = node.getAttribute("placeholder");
-      node.setAttribute("placeholder", lang === "en" ? (arToEnMap.get(placeholderText) || placeholderText) : (enToArMap.get(placeholderText) || placeholderText));
+      let p = node.getAttribute("placeholder");
+      node.setAttribute(
+        "placeholder",
+        lang === "en" ? (arToEnMap.get(p) || p) : (enToArMap.get(p) || p)
+      );
     }
 
-    // ترجمة محتوى ::before
+    // ترجمة ::before
     const computedStyle = window.getComputedStyle(node, '::before');
     let content = computedStyle.getPropertyValue('content').replace(/['"]/g, '').trim();
     if (content && content !== 'none') {
-      let translatedContent = lang === "en" ? (arToEnMap.get(content) || content) : (enToArMap.get(content) || content);
+      let translatedContent =
+        lang === "en" ? (arToEnMap.get(content) || content) : (enToArMap.get(content) || content);
+
       if (translatedContent !== content) {
-        const className = `translated-before-${lang}-${node.tagName.toLowerCase()}-${Date.now()}`;
+        const className = `translated-before-${lang}-${Date.now()}`;
         node.classList.add(className);
         const styleSheet = document.createElement('style');
         document.head.appendChild(styleSheet);
@@ -237,15 +256,28 @@ function translatePage(lang) {
   localStorage.setItem("selectedLang", lang);
 }
 
+// تطبيق اللغة المحفوظة
 const savedLang = localStorage.getItem("selectedLang") || "en";
 translatePage(savedLang);
 
+// أزرار التبديل
 document.getElementById("btn-ar")?.addEventListener("click", () => translatePage("ar"));
 document.getElementById("btn-en")?.addEventListener("click", () => translatePage("en"));
 
+// === MutationObserver — ترجمة النصوص الجديدة فقط ===
 if (typeof window.observer === 'undefined') {
-  window.observer = new MutationObserver(() => {
-    translatePage(localStorage.getItem("selectedLang") || "en");
+  window.observer = new MutationObserver(mutations => {
+    const lang = localStorage.getItem("selectedLang") || "en";
+
+    mutations.forEach(mutation => {
+      // نتجاهل أي تحديث بدون عناصر مضافة (حتى لا نعيد الترجمة)
+      if (!mutation.addedNodes.length) return;
+
+      mutation.addedNodes.forEach(node => {
+        translateNode(node, lang);
+      });
+    });
   });
+
   window.observer.observe(document.body, { childList: true, subtree: true });
 }
