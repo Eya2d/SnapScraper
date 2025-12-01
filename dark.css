@@ -1,0 +1,222 @@
+body.dark-mode {
+    background: #313439;
+    color: #fffffffc;
+}
+body.dark-mode a {
+    color: #fffffffc;
+}
+body.dark-mode .sitteng-a:hover {
+    color: #fffffffc;
+    font-weight: 400;
+}
+body.dark-mode .container234 {
+    background: #313439c2;
+    box-shadow: 0 0 0 1px inset #313439, 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+/* body.dark-mode .ffde2 button:hover {
+    background: #ffffff11;
+} */
+body.dark-mode  hr {
+    background: #d0e8ff21;
+}
+body.dark-mode .zss:hover {
+    background-color: #ffffff11;
+}
+body.dark-mode .zoom:hover {
+    background-color: #3b9aff;
+}
+body.dark-mode .ddeew {
+    background: #ffffff1c;
+}
+body.dark-mode .ddeew input {
+    color: rgba(255, 255, 255, 0.904);
+}
+body.dark-mode button {
+    color: white;
+}
+body.dark-mode .zoom1 #zood {
+    box-shadow: 0 0 0 1px inset #31343900, 0 0 0 2px inset #78c0ffb3;
+}
+body.dark-mode icon svg, .dark-mode #foxs button svg {
+    color: #ededed;
+    fill: #ededed;
+    stroke: #ededed;
+}
+body.dark-mode .ddeew:focus-within {
+    box-shadow: 0px 2px 6px #2b2d31c7;
+    outline-color: #00000017;
+    background: #ffffff29;
+}
+body.dark-mode .xoox {
+    background: #0083f5;
+}
+body.dark-mode .xoox new {
+    background-color: #ffffff;
+}
+body.dark-mode .xoox:hover {
+    background: #269aff;
+}
+/* body.dark-mode .ffde2 button:hover {
+    background: #ffffff11;
+} */
+body.dark-mode .jaxe a {
+    color: #78c0ff;
+    background: #42a7ff36;
+}
+body.dark-mode .jaxe a:hover {
+    background: #1b95ff61;
+}
+body.dark-mode .sitteng-a select {
+    background: #3f4246;
+    color: white;
+}
+body.dark-mode .sitteng-a select:hover {
+    outline: solid 1px #ffffff28;
+}
+body.dark-mode .sitteng {
+    /* background-color: #313439; */
+}
+body.dark-mode .no_scrol {
+    background: #3134399e;
+}
+body.dark-mode .zoom {
+    background-color: #1d8aff;
+}
+body.dark-mode input[type="checkbox"]:hover:before {
+    background-color: #ffffff10;
+}
+body.dark-mode input[type="checkbox"]:active:before {
+    background-color: #ffffff1c;
+}
+body.dark-mode input[type="checkbox"]:checked:hover:before {
+    padding: 18px;
+    background: #0095ff26;
+}
+body.dark-mode input[type="checkbox"]:checked:active:before {
+    padding: 18px;
+    background: #0095ff4f;
+}
+body.dark-mode .close-button button:hover {
+    background: #ffffff11;
+}
+body.dark-mode #zood:hover {
+    background: #ffffff13;
+}
+body.dark-mode #zood:active {
+    background: #ffffff2f;
+}
+body.dark-mode .menu-div, .dark-mode #netnet-progress-bar {
+    background: #313439;
+    box-shadow: 0px 4px 14px #00000063;
+}
+.dark-mode .custom-notification {
+    background: #3f4349;
+    box-shadow: 0px 4px 14px #00000063;
+}
+body.dark-mode .menu-div button:hover, body.dark-mode .jex-lang:hover {
+    background: rgba(255, 255, 255, 0.067);
+}
+body.dark-mode .Vipsub {
+    background: #313439a8;
+    box-shadow: 0px 4px 14px #00000063;
+}
+body.dark-mode .bak-body .name123 {
+    /* box-shadow: 0 0 0 2px #55776c; */
+    color: #495261;
+}
+body.dark-mode .name123 {
+    /* box-shadow: 0 0 0 2px #313439; */
+    color: #495261;
+}
+body.dark-mode .fffe .name123 {
+    /* box-shadow: 0 0 0 8px #313439; */
+    outline: rgba(204, 204, 204, 0.8) dashed 1px;;
+}
+body.dark-mode .logo:hover .Vipsub {
+    box-shadow: 0px 4px 14px #00000063;
+}
+body.dark-mode .Vipsub-button:focus {
+    box-shadow: 0 0 0 2px #313439, 0 0 0 3px #24e3d9;
+}
+body.dark-mode .zssx:hover {
+    background: #ffffff1f;
+}
+body.dark-mode .ripple {
+    background: rgba(255, 255, 255, 0.116);
+}
+body.dark-mode .confirm-dialog {
+    background-color: #313439;
+}
+body.dark-mode .confirm-dialog button#confirmCancel {
+    background: #ffffff33;
+    color: white;
+}
+body.dark-mode .confirm-dialog button#confirmCancel:hover {
+    background: #ffffff44;
+}
+/* body.dark-mode ::-webkit-scrollbar-track {
+    background: #ffffff26;
+} */
+body.dark-mode .images-container ::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+body.dark-mode .hover {
+    background: #313439;
+}
+body.dark-mode .storage {
+    background: #42a7ff36;
+    outline-color: #75bfff94;
+}
+body.dark-mode #loader-wrapper {
+    background-color: rgba(0, 0, 0, 0.5);;
+}
+body.dark-mode .Vipsub-button {
+    color: #313439;
+}
+body.dark-mode .g1 {
+    display: block;
+}
+body.dark-mode .g2 {
+    display: none;
+}
+body.dark-mode input[type="search"]::-webkit-search-cancel-button {
+    filter: drop-shadow(0px 1px 3px rgba(0, 0, 0, 0.685));
+}
+body.dark-mode ::placeholder {
+    color: rgba(255, 255, 255, 0.616);
+}
+body.dark-mode .ss::before {
+    background: #31343991;
+    box-shadow: 3px 0px 8px #31343991,-3px 0px 8px #31343991;
+}
+body.dark-mode .background {
+    background: radial-gradient(circle at center, #313439, #313439);
+}
+body.dark-mode .cci #deselect-all {
+    color: rgb(255 255 255);
+    background: #ff939385;
+    border-radius: 10px;
+    box-shadow: 0 0 0 1px rgb(255 171 171) inset;
+}
+body.dark-mode vo {
+    box-shadow: 0 0 0 1px #1e1e1e, 0px 1px 2px #00000082;
+    background: #ffffff26;
+}
+.dark-mode .svs123 .xoox {
+    background: #0083f569;
+}
+.dark-mode .svs123 .xoox:hover {
+    background: #0083f5a1;
+}
+.dark-mode .window-image {
+    background: #313439;
+    box-shadow: 0px 4px 14px #00000063;
+}
+.dark-mode #foxs button {
+    border-color: rgba(204, 204, 204, 0.698);
+    background: #313439;
+    box-shadow: 0px 4px 14px #00000063;
+}
+.dark-mode #foxs button:hover {
+    background: #747678;
+}

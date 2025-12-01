@@ -1,0 +1,104 @@
+.body-EN {
+    /* animation: body-EN 0.5s ease forwards; */
+}
+.body-EN .sitteng-div hr {
+    margin-left: 45px;
+    margin-right: 0px;
+}
+.body-EN .sitteng-a{
+    padding-left: 16px;
+    padding-right: 10px;
+    direction: rtl;
+}
+@keyframes body-EN {
+  from {
+    opacity: 0;
+  }
+  to {
+    
+  }
+}
+.body-EN .ffre {
+    direction: rtl;
+}
+.body-EN .ffre span {
+    margin-left: 15px;
+    margin-right: 0;
+}
+.body-EN .fffe {
+    direction: rtl;
+}
+.body-EN .xxxo icon {
+    padding-left: 5px;
+}
+.body-EN .nonew {
+    left: 0;
+    right: auto;
+}
+.body-EN button {
+    /* font-family: system-ui; */
+}
+.body-EN .ddeew {
+    direction: rtl;
+}
+.body-EN .ddeew label {
+    right: 10px;
+    left: auto;
+}
+.body-EN .ddeew input {
+    padding-right: 35px;
+    padding-left: 5px;
+}
+.body-EN .fffe .name123 {
+    right: 11px;
+    left: auto;
+}
+.body-EN::before {
+    direction: rtl;
+    text-align: right;
+}
+.body-EN .dde {
+    direction: rtl;
+}
+.body-EN .ccxxs svg {
+    margin: 0;
+    margin-left: 5px;
+}
+.body-EN .menu-div button {
+    padding-right: 36px;
+    padding-left: 14px;
+    justify-content: right;
+    font-family: system-ui;
+}
+.body-EN .menu-div button xx {
+    position: absolute;
+    right: 8px;
+    left: auto;
+}
+.body-EN .menu-div button icon {
+    position: absolute;
+    right: 10px;
+    left: auto;
+}
+.body-EN .ccxxs {
+    font-family: system-ui;
+    font-size: 11px;
+}
+.body-EN #deselect-all, #select-all {
+    font-family: system-ui;
+    font-size: 11px;
+}
+.body-EN .chat-div-img {
+    font-family: system-ui;
+    font-weight: 600;
+}
+.body-EN .lang-ua .menuw {
+    transform-origin: left top;
+    transition: ease 0.3s;
+}
+.body-EN .netent-nm {
+    direction: rtl;
+}
+.body-EN .fggggrre {
+    direction: rtl
+}
